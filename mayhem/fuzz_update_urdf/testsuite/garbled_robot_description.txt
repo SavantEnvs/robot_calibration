@@ -1,0 +1,11 @@
+second_joint: 0.245
+third_joint_x: 0.1
+third_joint_y: -0.2
+third_joint_z: 0.3
+third_joint_a: 0.5
+third_joint_b: -0.25
+third_joint_c: 1.0
+first_joint_x: 0.01
+first_joint_a: 0.2
+---
+<?xml version='1.0' ?><robot name='test'>  <link name='link_0'/>  <joint name='first_joint' type='fixed'>    <origin xyz='1  1 1'/>    <parent link='link_0'/>    <child link='link_1'/>  </joint>  <link name='link_1'/></robot>

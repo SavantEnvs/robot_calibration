@@ -1,0 +1,14 @@
+project: savantenvs/robot_calibration
+target: fuzz_optimize
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_optimize/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fuzz_optimize
+    libfuzzer: true
+    timeout: 10
+    env:
+      # urdf::Model (built by Optimizer's constructor) finds its parser plugins through the ament index.
+      AMENT_PREFIX_PATH: /opt/ros/jazzy

@@ -1,0 +1,11 @@
+project: savantenvs/robot_calibration
+target: fuzz_update_urdf
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_update_urdf/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fuzz_update_urdf
+    libfuzzer: true
+    timeout: 5

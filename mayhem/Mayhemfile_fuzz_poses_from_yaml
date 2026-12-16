@@ -1,0 +1,11 @@
+project: savantenvs/robot_calibration
+target: fuzz_poses_from_yaml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_poses_from_yaml/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/fuzz_poses_from_yaml
+    libfuzzer: true
+    timeout: 5

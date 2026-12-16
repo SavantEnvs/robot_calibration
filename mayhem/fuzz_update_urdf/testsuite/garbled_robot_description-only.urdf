@@ -1,0 +1,1 @@
+<?xml version='1.0' ?><robot name='test'>  <link name='link_0'/>  <joint name='first_joint' type='fixed'>    <origin xyz='1  1 1'/>    <parent link='link_0'/>    <child link='link_1'/>  </joint>  <link name='link_1'/></robot>
